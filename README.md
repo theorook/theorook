@@ -13,11 +13,6 @@
 
 ---
 
-## Areas of interest
-
-- **Machine learning**
-- **Cybersecurity**
-
 <!--
 ## What I'm working on
 
@@ -45,6 +40,11 @@
 | Audio | ElevenLabs |
 | Tooling | Git, GitHub, GitLab, VS Code, IntelliJ IDEA, Xcode, Visual Paradigm |
 | Platforms | Linux |
+
+## Personal interests
+
+- **Machine learning**
+- **Cybersecurity**
 
 ## Get in touch
 
