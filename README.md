@@ -27,23 +27,24 @@
 ## Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python and Java">
+  <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" alt="Python, Java and C">
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea&theme=dark" alt="Git, GitHub, GitLab, VS Code and IntelliJ IDEA">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea&theme=dark" alt="Git, GitHub, GitLab, VS Code and IntelliJ IDEA"><img src="assets/xcode.svg" alt="Xcode"><img src="assets/visualparadigm.svg" alt="Visual Paradigm">
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=blender,robloxstudio&theme=dark" alt="Blender and Roblox Studio">
+  <img src="https://skillicons.dev/icons?i=blender,robloxstudio,linux&theme=dark" alt="Blender, Roblox Studio and Linux">
 </p>
 
 | Area | What I use |
 |---|---|
-| Languages | Python, Java, Luau |
+| Languages | Python, Java, C, Luau |
 | 3D and games | Blender, Roblox Studio |
 | Audio | ElevenLabs |
-| Tooling | Git, GitHub, GitLab, VS Code, IntelliJ IDEA |
+| Tooling | Git, GitHub, GitLab, VS Code, IntelliJ IDEA, Xcode, Visual Paradigm |
+| Platforms | Linux |
 
 ## Get in touch
 
