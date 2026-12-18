@@ -22,7 +22,7 @@
 ## Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,haskell,sqlite,html,css&theme=dark" alt="Python, Java, JavaScript, C, Haskell, SQLite, HTML and CSS">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,haskell,sqlite,html,css,tensorflow&theme=dark" alt="Python, Java, JavaScript, C, Haskell, SQLite, HTML, CSS and TensorFlow">
 </p>
 
 <p>
@@ -36,6 +36,7 @@
 | Area | What I use |
 |---|---|
 | Languages | Python, Java, JavaScript, C, Haskell, Luau, 32-bit ARM assembly, SQL |
+| Machine learning | TensorFlow and Keras, transfer learning (MobileNetV2), scikit-learn, NumPy, Matplotlib |
 | Web | SQLite, HTML, CSS |
 | 3D and games | Blender, Roblox Studio |
 | Audio | ElevenLabs |
