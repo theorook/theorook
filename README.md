@@ -25,7 +25,7 @@
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea&theme=dark" alt="Git, GitHub, GitLab, VS Code and IntelliJ IDEA"><img src="assets/xcode.svg" alt="Xcode"><img src="assets/visualparadigm.svg" alt="Visual Paradigm">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,idea&theme=dark" alt="Git, GitHub, GitLab, Docker, VS Code and IntelliJ IDEA"><img src="assets/xcode.svg" alt="Xcode"><img src="assets/visualparadigm.svg" alt="Visual Paradigm">
 </p>
 
 <p>
@@ -37,7 +37,7 @@
 | Languages | Python, Java, JavaScript, C, Haskell, Luau, 32-bit ARM assembly, SQL |
 | 3D and games | Blender, Roblox Studio |
 | Audio | ElevenLabs |
-| Tooling | Git, GitHub, GitLab, VS Code, IntelliJ IDEA, Xcode, Visual Paradigm |
+| Tooling | Git, GitHub, GitLab, Docker, VS Code, IntelliJ IDEA, Xcode, Visual Paradigm |
 | Platforms | Linux |
 
 ## Personal interests
