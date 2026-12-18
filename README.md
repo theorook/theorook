@@ -34,7 +34,7 @@
 
 | Area | What I use |
 |---|---|
-| Languages | Python, Java, C, Luau |
+| Languages | Python, Java, JavaScript, C, Haskell, Luau, 32-bit ARM assembly, SQL |
 | 3D and games | Blender, Roblox Studio |
 | Audio | ElevenLabs |
 | Tooling | Git, GitHub, GitLab, VS Code, IntelliJ IDEA, Xcode, Visual Paradigm |
