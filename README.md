@@ -53,6 +53,6 @@
 
 ## Get in touch
 
-I'm happy to chat about projects, placements and anything else. The easiest way is to open an issue or message me through GitHub.
+The easiest way is to open an issue or message me through GitHub.
 
 <p align="center"><sub>Always learning.</sub></p>
