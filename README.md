@@ -54,5 +54,3 @@
 ## Get in touch
 
 To get in touch, open an issue or message me through GitHub.
-
-<p align="center"><sub>Always learning.</sub></p>
