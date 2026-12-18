@@ -24,18 +24,26 @@
 - **Project name:** [`repo-name`](https://github.com/theorook/repo-name), one or two lines on what it does and how.
 -->
 
-<!--
 ## Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode&theme=dark" alt="Languages and tools">
+  <img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python and Java">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea&theme=dark" alt="Git, GitHub, GitLab, VS Code and IntelliJ IDEA">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=blender,robloxstudio&theme=dark" alt="Blender and Roblox Studio">
 </p>
 
 | Area | What I use |
 |---|---|
-| Languages | |
-| Tooling | |
--->
+| Languages | Python, Java, Luau |
+| 3D and games | Blender, Roblox Studio |
+| Audio | ElevenLabs |
+| Tooling | Git, GitHub, GitLab, VS Code, IntelliJ IDEA |
 
 ## Get in touch
 
