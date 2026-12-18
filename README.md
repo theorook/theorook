@@ -21,7 +21,7 @@
 ## Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" alt="Python, Java and C">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,haskell,sqlite&theme=dark" alt="Python, Java, JavaScript, C, Haskell and SQLite">
 </p>
 
 <p>
