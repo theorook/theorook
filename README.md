@@ -53,6 +53,6 @@
 
 ## Get in touch
 
-The easiest way is to open an issue or message me through GitHub.
+To get in touch, open an issue or message me through GitHub.
 
 <p align="center"><sub>Always learning.</sub></p>
