@@ -21,7 +21,7 @@
 ## Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,haskell,sqlite&theme=dark" alt="Python, Java, JavaScript, C, Haskell and SQLite">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,haskell,sqlite,html,css&theme=dark" alt="Python, Java, JavaScript, C, Haskell, SQLite, HTML and CSS">
 </p>
 
 <p>
@@ -35,6 +35,7 @@
 | Area | What I use |
 |---|---|
 | Languages | Python, Java, JavaScript, C, Haskell, Luau, 32-bit ARM assembly, SQL |
+| Web | SQLite, HTML, CSS |
 | 3D and games | Blender, Roblox Studio |
 | Audio | ElevenLabs |
 | Tooling | Git, GitHub, GitLab, Docker, VS Code, IntelliJ IDEA, Xcode, Visual Paradigm |
