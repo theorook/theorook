@@ -47,6 +47,9 @@
 
 - **Machine learning**
 - **Cybersecurity**
+- **Gym:** BUCS member at David Ross Sports Village.
+- **Valorant:** peak Immortal 2, 196 RR.
+- **TV shows:** The Boys and Invincible.
 
 ## Get in touch
 
