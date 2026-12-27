@@ -17,7 +17,7 @@
 
 - **Machine Learning:** [`imageclassifier`](https://github.com/theorook/imageclassifier), a cat vs dog image classifier built with TensorFlow. It uses transfer learning on a frozen MobileNetV2 base with ImageNet weights, trained on about 23,000 images with an 80/10/10 train, validation and test split. It reaches about 78% accuracy on the held-out test set, with a confusion matrix and accuracy and loss graphs for evaluation.
 - **Short-Form Video Content Automation:** *Pete the Professional*, an automated pipeline for TikTok and YouTube Shorts. Python scripts build and render each scene in Blender from a shared style module, and a colour check holds every render to the series' visual style. ElevenLabs generates the voiceover, with automatic speed matching and volume levelling.
-- **Roblox Game Development:** *+1 Heat a Gun*, a simulator game built in Roblox Studio with Luau. Players heat up their gun, fire it down a pit to earn trophies and buy better guns, then break through the bottom to open a portal to the next world. It also has pets, rebirths, daily rewards and leaderboards, and its scripts are kept in Git and synced into Studio with Rojo.
+- **Roblox Game Development:** *+1 Heat a Gun*, a voxel-style simulator game built in Roblox Studio with Luau. Its guns are chunky voxel builds, its map is made of bricks with a stud texture, and the game uses my own reusable UI design system: glossy studded headers, animated buttons, sound effects and shop, items and rebirth menus.
 
 ## Tech
 
